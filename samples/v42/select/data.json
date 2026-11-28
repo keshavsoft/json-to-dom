@@ -1,0 +1,112 @@
+{
+    "tagName": "div",
+    "attributes": {
+        "data-role": "select-container",
+        "id": "select-base-id"
+    },
+    "children": [
+        {
+            "tagName": "select",
+            "attributes": {
+                "id": "itemName",
+                "name": "itemName",
+                "data-name": "itemName",
+                "class": "form-select shadow-sm mb-3"
+            },
+            "children": [
+                {
+                    "tagName": "option",
+                    "textContent": "0.09/30mm High Tensile Bolt",
+                    "attributes": {
+                        "value": "0.09/30mm High Tensile Bolt"
+                    }
+                },
+                {
+                    "tagName": "option",
+                    "textContent": "0.11-25 Galvanized Wire Coil",
+                    "attributes": {
+                        "value": "0.11-25 Galvanized Wire Coil"
+                    }
+                },
+                {
+                    "tagName": "option",
+                    "textContent": "0.11-30 Stainless Steel Rod",
+                    "attributes": {
+                        "value": "0.11-30 Stainless Steel Rod"
+                    }
+                }
+            ]
+        },
+        {
+            "tagName": "select",
+            "attributes": {
+                "id": "category",
+                "name": "category",
+                "data-name": "category",
+                "class": "form-select shadow-sm mb-3"
+            },
+            "children": [
+                {
+                    "tagName": "option",
+                    "textContent": "Fasteners",
+                    "attributes": {
+                        "value": "Fasteners"
+                    }
+                },
+                {
+                    "tagName": "option",
+                    "textContent": "Raw Materials",
+                    "attributes": {
+                        "value": "Raw Materials"
+                    }
+                },
+                {
+                    "tagName": "option",
+                    "textContent": "Extrusions",
+                    "attributes": {
+                        "value": "Extrusions"
+                    }
+                },
+                {
+                    "tagName": "option",
+                    "textContent": "Electrical",
+                    "attributes": {
+                        "value": "Electrical"
+                    }
+                }
+            ]
+        },
+        {
+            "tagName": "select",
+            "attributes": {
+                "id": "baseUnit",
+                "name": "baseUnit",
+                "data-name": "baseUnit",
+                "class": "form-select shadow-sm mb-3"
+            },
+            "children": [
+                {
+                    "tagName": "option",
+                    "textContent": "kgs",
+                    "attributes": {
+                        "value": "kgs"
+                    }
+                },
+                {
+                    "tagName": "option",
+                    "textContent": "kgs",
+                    "attributes": {
+                        "value": "kgs"
+                    }
+                },
+                {
+                    "tagName": "option",
+                    "textContent": "pcs",
+                    "attributes": {
+                        "value": "pcs"
+                    }
+                }
+            ]
+        }
+    ]
+}
