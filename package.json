@@ -1,6 +1,6 @@
 {
   "name": "@keshavsoft/json-to-dom",
-  "version": "42.1.5",
+  "version": "42.1.6",
   "description": "Zero-dependency DOM orchestrator compiling JSON specifications into live browser DOM by orchestrating @keshavsoft/json-to-tag and spec-to-dom.",
   "publishConfig": {
     "access": "public"
@@ -49,6 +49,6 @@
   },
   "dependencies": {
     "spec-to-dom": "^1.2.2",
-    "@keshavsoft/json-to-tag": "^1.12.2"
+    "@keshavsoft/json-to-tag": "^1.13.1"
   }
 }
