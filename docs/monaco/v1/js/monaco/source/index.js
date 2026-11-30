@@ -18,14 +18,7 @@ export function resolveSourceTarget(pane) {
     const queryUrl = params.get(`url${pane.paneNumber}`) ?? (pane.paneNumber === 1 ? params.get('url') : null);
     const source = queryUrl || pane[`url${pane.paneNumber}`] || pane.url || pane.fileName;
 
-    if (/^https?:\/\//i.test(source)) return source;
-    if (source.startsWith('/')) {
-        // GitHub Pages project sites live below /<repo>/; resolve root-relative
-        // config paths against the deployed site's base URL.
-        const base = new URL('.', window.location.href);
-        return new URL(source.replace(/^\/+/, ''), base).href;
-    }
-    return `./data/${encodeURIComponent(source)}`;
+    return source;
 }
 
 export async function loadInitialSource(paneOrFileName) {
