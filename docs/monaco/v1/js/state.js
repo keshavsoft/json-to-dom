@@ -5,7 +5,6 @@ export const paneConfigs = [
     "editorId": "editor1",
     "language": "json",
     "fileName": "pane1.json",
-    "url1": "https://keshavsoft.github.io/declarative-spec/json/v6/spec.json",
     "url": "./data/pane1.json",
     "contentText": "{\n  \"pane\": 1\n}"
   }
