@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monaco Studio | json-to-dom</title>
+    <meta name="description" content="Open the Monaco Studio folders for json-to-dom: v1 and v2.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col antialiased">
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="../index.html" class="flex items-center space-x-2.5 font-extrabold text-lg text-slate-900 hover:text-blue-600 transition">
+                <span class="w-8 h-8 rounded-lg bg-gradient-to-tr from-blue-700 to-blue-500 text-white flex items-center justify-center font-black text-sm shadow-md">JD</span>
+                <span>json-to-dom</span>
+            </a>
+            <nav class="flex items-center space-x-4 text-sm font-medium">
+                <a href="../index.html" class="text-slate-600 hover:text-blue-600 transition">Docs</a>
+                <a href="./v1/index.html" class="text-slate-600 hover:text-blue-600 transition">v1</a>
+                <a href="./v2/index.html" class="text-slate-600 hover:text-blue-600 transition">v2</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex-1 w-full">
+        <section class="mb-8">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider mb-3">
+                Monaco Studio
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">Both Monaco folders</h1>
+            <p class="text-sm sm:text-base text-slate-600 mt-2 max-w-2xl">Open either studio. Each folder is a self-contained Monaco editor that loads a JSON spec and renders it.</p>
+        </section>
+
+        <section class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <a href="./v1/index.html" class="zoom-card block p-6 bg-white rounded-2xl border border-slate-200">
+                <div class="text-xs font-bold uppercase tracking-wider text-blue-600 mb-3">monaco / v1</div>
+                <h2 class="text-xl font-bold text-slate-900 mb-2">Studio v1</h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-6">Single-pane Monaco editor, file picker, and render action in the v1 folder.</p>
+                <span class="text-sm font-semibold text-blue-600">Open v1/index.html &rarr;</span>
+            </a>
+
+            <a href="./v2/index.html" class="zoom-card block p-6 bg-white rounded-2xl border border-slate-200">
+                <div class="text-xs font-bold uppercase tracking-wider text-indigo-600 mb-3">monaco / v2</div>
+                <h2 class="text-xl font-bold text-slate-900 mb-2">Studio v2</h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-6">Single-pane Monaco editor, file picker, and render action in the v2 folder.</p>
+                <span class="text-sm font-semibold text-indigo-600">Open v2/index.html &rarr;</span>
+            </a>
+        </section>
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 py-6 text-center text-xs text-slate-500">
+        <a href="../index.html" class="font-semibold text-slate-700 hover:text-blue-600">@keshavsoft/json-to-dom</a>
+    </footer>
+
+</body>
+
+</html>
